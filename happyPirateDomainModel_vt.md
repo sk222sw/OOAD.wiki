@@ -1,0 +1,1 @@
+![Happy Pirate Domain Model v2](http://yuml.me/68049cfd.png)
