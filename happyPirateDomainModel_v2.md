@@ -6,4 +6,4 @@ We changed the multiplicity between _Boat_ and _Berth_ from 1 to 0...1, since a 
 
 We also got feedback saying that our _Place_ and _Image_ attributes should be classes, but we do not see how we would benefit from this, as they both are texts/descriptions in the end.
 
-[Peer Review 1] from Jonas Mattsson (https://www.dropbox.com/sh/k6cm1ech26yh8br/AADmuRVo1502neDwFMpURtEqa/Workshop_1/Sent%20Peer%20reviews/45.%20sk222sw%40student.lnu.se?dl=0)
+[Peer Review 1](https://www.dropbox.com/sh/k6cm1ech26yh8br/AADmuRVo1502neDwFMpURtEqa/Workshop_1/Sent%20Peer%20reviews/45.%20sk222sw%40student.lnu.se?dl=0) from Jonas Mattsson
