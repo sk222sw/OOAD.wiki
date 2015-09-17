@@ -10,3 +10,7 @@
 Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 
 ### Peer Reviews
+
+[John Herrlin](https://docs.google.com/document/d/1hs9_gYcdNE6qmR2-fDzKu7WQWqimqc9dKzIdYH0A_Hw/edit?usp=sharing)
+
+[Ludvig Magnusson](https://docs.google.com/document/d/1on_fQ_T-noCGEPhvv3YP5cAkdpQVcbFnYNXga03tGvw/edit)
