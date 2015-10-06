@@ -19,3 +19,4 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 
   [Version 1](https://github.com/sk222sw/OOAD/wiki/workshop2_v1)
 
+Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
