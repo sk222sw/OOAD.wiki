@@ -17,5 +17,5 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 
 ## Workshop 2
 
-  [Version 1]()
+  [Version 1](https://github.com/sk222sw/OOAD/wiki/workshop2_v1)
 
