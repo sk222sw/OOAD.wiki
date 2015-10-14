@@ -10,7 +10,7 @@
 
 We got critique about our controller method MenuChoice() having direct access to the GUI by calling the Console.WriteLine() & Console.ReadKey(). We fixed this by moving the "show member list type"-method from the controller to the view. We did this because we agreed that it would be a better MVC structure.
 
-Someone also pointed out that we did a call to the DALL directly from the view, and we fixed this by doing small refactoring.
+Someone also pointed out that we did a call to the DAL directly from the view, and we fixed this by doing small refactoring.
 
 We changed the magic numbers in the controller to enums and updated the class diagram. 
 
