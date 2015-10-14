@@ -19,6 +19,6 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 
   [Version 1](https://github.com/sk222sw/OOAD/wiki/workshop2_v1)
   
-  [Version 2](https://drive.google.com/file/d/0Bx3ukLUfYv-3OEtHTjFzdU1RY28/view?usp=sharing)
+  [Version 2](https://github.com/sk222sw/OOAD/wiki/workshop2_v2)
 
 Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
