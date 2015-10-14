@@ -9,7 +9,7 @@
 
 Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 
-### Peer Reviews
+### Our Peer Reviews
 
 [John Herrlin](https://docs.google.com/document/d/1hs9_gYcdNE6qmR2-fDzKu7WQWqimqc9dKzIdYH0A_Hw/edit?usp=sharing) jh222jx
 
@@ -22,3 +22,9 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
   [Version 2](https://github.com/sk222sw/OOAD/wiki/workshop2_v2)
 
 Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
+
+### Our Peer Reviews
+
+[John Herrlin](https://docs.google.com/document/d/1-WebHwCWdPpOHhEzCDh_UIX9g2Uafb0TGkloLyCmB7o/edit?usp=sharing) jh222jx
+
+[Otto Bergman](https://docs.google.com/document/d/1VtXXzhqJrgtIDimo9_99L8w1Afnb_IB5U048Yt6J2v8/edit?usp=sharing) ob222as
