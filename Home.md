@@ -28,3 +28,13 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 [John Herrlin](https://docs.google.com/document/d/1-WebHwCWdPpOHhEzCDh_UIX9g2Uafb0TGkloLyCmB7o/edit?usp=sharing) jh222jx
 
 [Otto Bergman](https://docs.google.com/document/d/1VtXXzhqJrgtIDimo9_99L8w1Afnb_IB5U048Yt6J2v8/edit?usp=sharing) ob222as
+
+## Workshop 3
+
+[Version 1](https://github.com/sk222sw/blackjack)
+
+### My peer reviews
+
+[Joakim Holmevi](https://docs.google.com/document/d/1mmphonjTB4IhzaMQ4RVhEpuoiyuJ6vWNX-SgQ3wUZ-A/edit?usp=sharing) jh222qr
+
+[Filip Rydberg](https://docs.google.com/document/d/1gN3uvEqzoqUrxad2xb-Nuzt5Ll4-XlguS2B7-mrxPcU/edit?usp=sharing) fr222cy
