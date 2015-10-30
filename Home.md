@@ -33,6 +33,13 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 
 [Version 1](https://github.com/sk222sw/blackjack)
 
+[Version 2](https://github.com/sk222sw/blackjack/releases/tag/0.2)
+
+I got some great feedback in the peer reviews:
+
+*I changed the names of my SoftSeventeenStrategy to SoftSeventeenHitStrategy and Subsrciber to Subject. 
+*I changed
+
 ### My peer reviews
 
 [Joakim Holmevi](https://docs.google.com/document/d/1mmphonjTB4IhzaMQ4RVhEpuoiyuJ6vWNX-SgQ3wUZ-A/edit?usp=sharing) jh222qr
