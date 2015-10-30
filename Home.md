@@ -37,8 +37,8 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 
 I got some great feedback in the peer reviews:
 
-*I changed the names of my SoftSeventeenStrategy to SoftSeventeenHitStrategy and Subsrciber to Subject. 
-*I changed
+* I changed the names of my SoftSeventeenStrategy to SoftSeventeenHitStrategy and Subsrciber to Subject. 
+* I changed
 
 ### My peer reviews
 
