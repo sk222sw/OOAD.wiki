@@ -38,7 +38,9 @@ Created with Adam Lundberg (al222jf) and Mattias Johansson (mj223dg)
 I got some great feedback in the peer reviews:
 
 * I changed the names of my SoftSeventeenStrategy to SoftSeventeenHitStrategy and Subsrciber to Subject. 
-* I changed
+* I refactored to get better coupling (concerning the fix for the duplicate code). 
+* I changed my observer pattern.
+* I took care of the bugs pointed out.
 
 ### My peer reviews
 
